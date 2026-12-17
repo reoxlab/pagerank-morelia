@@ -1,0 +1,23 @@
+{
+  "cruces": 1279,
+  "iteraciones": 103,
+  "rango_ganador": 0.002792227531940258,
+  "veces_promedio": 3.57125901335159,
+  "referencia_ganador": "el Acueducto",
+  "dist_referencia_m": 281.7750818840096,
+  "calles_ganador": 3,
+  "max_calles": 5,
+  "posicion_mas_calles": 32,
+  "top10_veces_promedio": [
+    3.6,
+    2.9,
+    2.8,
+    2.8,
+    2.7,
+    2.6,
+    2.5,
+    2.5,
+    2.4,
+    2.4
+  ]
+}
